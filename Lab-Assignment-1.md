@@ -14,10 +14,24 @@ A local account has been created and the repository has been cloned to the local
 
 <h3>Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.</h3>
 Under Big Data Analytics-Assignments repository 3 milestones are created as Iteration 1, Iteration 2 and Iteration 3. 
-<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab1-Data%20Flow%20And%20Architecture%20Diagram/Documentation/milestones.PNG" width="650/>
- Each Milestone is created with Start Date and End Date.
- Under each Milestone 5 tasks are created.
- Each task is assigned to its respective pipelines such as New Issue, Icebox, Backlog, In-Progress, Review, Done and Closed.
- Also each task is given a Story Point i.e. an estimate which is used measure the effort required to implement tasks.
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab1-Data%20Flow%20And%20Architecture%20Diagram/Documentation/milestones.PNG" width="650"/>
+
+ * Each Milestone is created with Start Date and End Date.
+ *  Under each Milestone 5 tasks are created.
+ * Each task is assigned to its respective pipelines such as New Issue, Icebox, Backlog, In-Progress, Review, Done and Closed.
+ * Also each task is given a Story Point i.e. an estimate which is used measure the effort required to implement tasks.
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab1-Data%20Flow%20And%20Architecture%20Diagram/Documentation/boards.PNG" width="650"/>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab1-Data%20Flow%20And%20Architecture%20Diagram/Documentation/issues.PNG" width="650"/>
+
+ * For each milestone burndown chart is generated which represents the work that is left verses time based on number of issues and its Story Points.
+
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab1-Data%20Flow%20And%20Architecture%20Diagram/Documentation/iteration1.PNG" width="650"/><br>
+
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab1-Data%20Flow%20And%20Architecture%20Diagram/Documentation/iteration2.PNG" width="650"/><br>
+
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab1-Data%20Flow%20And%20Architecture%20Diagram/Documentation/iteration3.PNG" width="650"/><br>
+
+
+
 
 
