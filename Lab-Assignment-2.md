@@ -37,8 +37,9 @@ Also two input files are read to perform <b>Intersection</b>,<b>Union</b>,<b>Joi
 After the sorting is done the most occured word using <b>first</b>,The top 3 words using <b>take</b> and in the filter operation<b> count</b> is used,also<b> saveAsTextFile</b> is used.<br>.
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/untitled3.png" width=650/>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/topwords.png" width="650"/><br>
-Hence 8 transformations and 4 actions have been performed.
-
+Hence 8 transformations and 4 actions have been performed.<br><br>
+<b>Map Reduce Paradigm</b><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/word%20count.png" width=650/> 
 
 
 
