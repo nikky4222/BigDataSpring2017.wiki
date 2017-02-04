@@ -32,7 +32,12 @@ Also two input files are read to perform <b>Intersection</b>,<b>Union</b>,<b>Joi
 <b>Output</b><br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/unionhighlight.png" width="650"/>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/intersecthiglight.png" width="650"/>
-<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/distincthighlight.png" width="650"/>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/distincthighlight.png" width="650"/><br><br>
+<b>Actions</b>
+After the sorting is done the most occured word using <b>first</b>,The top 3 words using <b>take</b> and in the filter operation<b> count</b> is used,also<b> saveAsTextFile</b> is used.<br>.
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/untitled3.png" width=650/>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/topwords.png" width="650"/><br>
+Hence 8 transformations and 4 actions have been performed.
 
 
 
