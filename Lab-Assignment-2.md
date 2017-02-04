@@ -10,11 +10,32 @@ All transformations in Spark are lazy, in that they do not compute their results
 A scala program has been written to demonstrated spark actions and transformations.<br><br>
 <b>Source Code</b><br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/Screenshot%20(33).png" width="650"/>
-<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/Screenshot%20(34).png" width="650"/><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/Screenshot%20(34).png" width="650"/><br><br>
 <b>Input1</b><br>
-<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/input.png" width="650"/><br>
-The input has been read through sc.TextFile and a flat map operation is performed to divide the input files to strings.
-Then a word count has been performed to dive the input file to (key,value) pairs.Then A sort operation is performed to find the most occured word.
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/input.png" width="650"/><br><br>
+<b>Transformations</b><br>
+The input has been read and a <b>flat map</b> operation is performed to divide the input files to strings.
+Then a word count has been performed using <b>map</b> and <b>reduceByKey</b> to divide the input file to (key,value) pairs.Then A sort operation is performed using <b>sortby</b> to find the most occured words.Also a <b>filter</b> operation is performed to find the number of lines that contains charachter'a'.
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/untitled2.png" width="650"/><br><br>
+<b>Output after performing a series of Transformation</b><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/sort.png" width="650"/>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/linehighlight.png" width="650"/><br>
+Also map and flat map were used with <b>upper case</b> functions to convert the files to upper case.
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/uppercasemap.png" width="650"/>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/upperflatmap.png" width="650"/><br>
+Also two input files are read to perform <b>Intersection</b>,<b>Union</b>,<b>Join</b> operations.<br><br>
+<b>Program</b><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/untitled4.png" width="650"/><br>
+<b>Input1</b><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/numinput1.png" width="650"/><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/numinput2.png" width="650"/><br><br>
+<b>Output</b><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/unionhighlight.png" width="650"/>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/intersecthiglight.png" width="650"/>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab2-Spark%20Transformation%20And%20Actions/Documentation/distincthighlight.png" width="650"/>
+
+
+
 
 
 
