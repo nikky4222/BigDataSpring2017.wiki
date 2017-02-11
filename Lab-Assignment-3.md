@@ -1,1 +1,1 @@
-LAB ASSIGNMENT 3
+<p align="center>LAB ASSIGNMENT 3</p>
