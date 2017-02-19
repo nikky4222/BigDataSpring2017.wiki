@@ -3,6 +3,11 @@
 Create your own dataset for Image Classification Problem. Use the workflow as discussed in the Tutorial 4 Session using Decision Tree Algorithm. Report the accuracy and confusion matrix obtained. In  the  Wiki  Page,  include  a  brief  description  of  your  dataset  and  purpose  behind  image  classification problem.<br>
 I have created a list with four classes <b>dolphin,elephant,flower,sun.</b><br><br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/list.png" width="650"><br>
+The training images corresponding to the list are.<br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/train1%60.png" width=650/><br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/train2.png" width=650/><br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/train3.png" width=650/><br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/train4.png" width=650/><br><br>
 From the main functions all the functions are called in sequence.<br>
 <b>SIFT.</b><br>
 Scale-invariant feature transform (SIFT) is an algorithm in computer vision to detect and describe local features in images.
@@ -23,6 +28,50 @@ Kmeans is calculated for different cluster values.Based on the cluster size the 
 Similary the kmeans is calculated for 300 clusters.<br><br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/kmeans300.png" width=650/><br>
 <b>kmeans for 900 clusters</b><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/kmeans900.png" width=650/><br>
+<b>Bag Of Words</b><br>
+These values are passed to the histogram functions which generate the bag of words.<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/histogram.png" width=650/><br>
+The function calculates the histograms which is passed to the randome forest function<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/histogramfunc.png" width=650/><br>
+<b>Decison Trees & Random Forests</b><br>
+Decision tree learning uses a decision tree as a predictive model which maps observationsT about an item (represented in the branches) to conclusions about the item's target value (represented in the leaves). It is one of the predictive modelling approaches used in statistics, data mining and machine learning. Tree models where the target variable can take a finite set of values are called classification trees; in these tree structures, leaves represent class labels and branches represent conjunctions of features that lead to those class labels. Decision trees where the target variable can take continuous values (typically real numbers) are called regression trees.<br>
+The histogram values are passed to the decision tree with corresponding depth and the confusion matrix are created.<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/random0.png" width=650/><br>
+Then the corresponding function is called and the values are generated.<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/random1.png" width=650/><br<br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/random2.png" width=650/><br>
+After all the functions are called the values are stored in seperate folders.<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/model.png" width=650/><br>
+<b>Training</b><br>
+Then the training data set is passed to the functions to calculate the accuracy<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/test1.png" width=650/><br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/test2.png" width=650/><br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/test3.png" width=650/><br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/test4.png" width=650/><br><br>
+These are passed to test function to classify and calculate confusion matrix.<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/testcase.png" width=650/><br>
+<b>ConfusionMatrix</b><br>
+A confusion matrix is a table that is often used to describe the performance of a classification model (or "classifier") on a set of test data for which the true values are known. The confusion matrix itself is relatively simple to understand, but the related terminology can be confusing.<br>
+Confusion matrix is calculated for different cluster sizr.<br>
+<b>Confusion Matrix for 100 clusters</b><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/kmeans100output.png" width=650/><br>
+Lets check the confusion mateix for 900 clusters.<br>
+<b>Confusion Matrix for 900 clusters</b>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/kmeans900.png" width=650/><br>
+<b>Confusion Matrix for 300 clusters(Maximum Performance)</b><br>
+For the cluster size 300 we have achieved maximum performance.<br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab4-Image%20Classification/Documentation/kmeans300output.png" width=650/>
+
+
+
+
+
+
+
+
+
+
 
 
 
