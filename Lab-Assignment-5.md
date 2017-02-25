@@ -1,4 +1,4 @@
-# <p align="center"><b><u>Big Data Assignment 5</u></b></p><hr>
+<p align="center"><b><u>Big Data Assignment 5</u></b></p><hr>
 <b>Student id:</b>16231555<br>
 <b>Class id:</b>18<br>
 <b>Name:</b>Lakshmi Nikitha Kona<br><hr>
@@ -58,6 +58,41 @@ Similarly its done for another image also.<br><br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab5-Google%20Conversation%20API%20-%20Client%20Application/Documentation/elephant.PNG" width=650/>
 ## <b><u>Task3</u></b><br>
 Build a simple application to have a conversion using Google Conversation Actions API about the summary you had generated about your video. Refer to Tutorial 5 Conversion Actions API tutorial. <hr>
+## <b><u>Agent Creation</u></b><br>
+To generate the summary first we need to create an agent in API.AI.This agent helps us to create entities and intents.<hr>
+This helps us to have a conversion using Google Conversation Actions API.<br>
+An agent name video has been created.Then entities and intents need to be created.<br>
+## <b><u>Entity Creation</u></b><br>
+Entities represent concepts and serve as a powerful tool for extracting parameter values from natural language inputs.<br>
+The entities that are used in a particular agent will depend on the parameter values that are expected to be returned as a result of agent functioning. In other words, a developer need not create entities for every concept mentioned in the agent – only for those required for actionable data.<br>
+We have created below entities about the video in lab4.<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab5-Google%20Conversation%20API%20-%20Client%20Application/Documentation/entity.PNG" width=650/><br>
+## <b><u>Intent Creation</u></b><br>
+An intent represents a mapping between what a user says and what action should be taken by your software.<br>
+Intent interfaces have the following sections:<br>
+User says<br>
+Action<br>
+Response<br>
+Contexts<br>
+We have created intents as below.<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab5-Google%20Conversation%20API%20-%20Client%20Application/Documentation/intent.PNG" width=650/><br>
+Based on the questions asked they are tagged to the coressponding entities.<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab5-Google%20Conversation%20API%20-%20Client%20Application/Documentation/intentcreation.PNG" width=650/><br>
+## <b><u>Web Simulator</u></b><br>
+To interact with the Google Conversation we need to integrate with the web simulator.It answers us based on the questions
+asked,by checking with the corresponding entity and intents.<br>
+## <b><u>Conversation</u></b><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab5-Google%20Conversation%20API%20-%20Client%20Application/Documentation/json1.PNG" width=650/><br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab5-Google%20Conversation%20API%20-%20Client%20Application/Documentation/json2.PNG" width=650/><br><hr>
+
+
+
+
+
+
+
+
+
 
 
 
