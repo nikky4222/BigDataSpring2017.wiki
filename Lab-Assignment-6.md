@@ -16,7 +16,11 @@ A dataset with three images is taken from the given video nd the features are ex
 The three images from the videos are sent to object feature detection from Openimaj and the features are detected from it.<br>
 ## <b><u>Openimaj</u></b><br>
 OpenIMAJ is an award-winning set of libraries and tools for multimedia content analysis and content generation. OpenIMAJ is very broad and contains everything from state-of-the-art computer vision (e.g. SIFT descriptors, salient region detection, face detection, etc.) and advanced data clustering, through to software that performs analysis on the content, layout and structure of webpages.<br><br>
-<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/output.PNG" width=650/><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/output.PNG" width=450/><br>
+## <b><u>Object Detection</u></b><br>
+Next the video is taken as an input and the features from the video are checked with the features of the features extracted from the screenshots and the data are stored in the features text file.<br>
+
+
 
 
 
