@@ -16,9 +16,44 @@ A dataset with three images is taken from the given video nd the features are ex
 The three images from the videos are sent to object feature detection from Openimaj and the features are detected from it.<br>
 ## <b><u>Openimaj</u></b><br>
 OpenIMAJ is an award-winning set of libraries and tools for multimedia content analysis and content generation. OpenIMAJ is very broad and contains everything from state-of-the-art computer vision (e.g. SIFT descriptors, salient region detection, face detection, etc.) and advanced data clustering, through to software that performs analysis on the content, layout and structure of webpages.<br><br>
-<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/output.PNG" width=450/><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/output.PNG" width="450"/><br>
 ## <b><u>Object Detection</u></b><br>
 Next the video is taken as an input and the features from the video are checked with the features of the features extracted from the screenshots and the data are stored in the features text file.<br>
+when the program is run the below screesnshot is shown.<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/Feature%20Console.PNG" width="650"/><br>
+After the progrm is executed the fetures are extracted and displyed.<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/featureextract.PNG" width="250"/>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/featureextract2.PNG" width="250"><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/featureextract3.PNG" width="250" hspace=10/><br>
+## <b><u>Object Detection Output</u></b><br>
+The output specifies a box around the image.<br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/box1.PNG" width="250"/>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/box4.PNG" width="250" hspace=10/><br>
+The box is diaplayed around the image.Hence the desired output is obtained.<br>
+## <b><u>Decision Tree generations</u></b><br>
+These features and the test featuretext data is sent to the decision tree and Random tree to create a confusion matrix
+and accuracy is checked  and based on the accuracy the weights can be adjusted to get the required output.<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/dt1.png" width="650"/><br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/dt2.png" width="650"/><br><br>
+## <b><u>Random Tree generations</u></b><br>
+Hence the output is sent to the random tree and the accurcy is generated.<br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/rf1.png" width=650/><br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/rf2.png" width=650/><br><br>
+The box is displayed around the image.Hence the desired output is obtained.<br>
+## <b><u>Task 2</u></b><br>
+Write an Android application<br> <b>1)</b>Image classification (fuzzy) and object detection through the Spark API<br>  <b>2)</b>Image classification/object detection using Clarifei API.<hr>
+The image classification is done by developing an android app and the server is run at the backend.After the predict button is clicked the server is called and the output is displayed on the console.<br><br>
+## <b><u>Image Prediction</u></b><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/sun.PNG" width="250"/>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/elephant.PNG" width="250" hspace=20/><br>
+Hence once the predict button is pressed the output is displayed.<br>
+## <b><u>Android Application with Clarifai And Spark</u></b><br>
+
+
+
+
+
+
 
 
 
