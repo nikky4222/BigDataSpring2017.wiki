@@ -48,6 +48,14 @@ The image classification is done by developing an android app and the server is 
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/elephant.PNG" width="250" hspace=20/><br>
 Hence once the predict button is pressed the output is displayed.<br>
 ## <b><u>Android Application with Clarifai And Spark</u></b><br>
+An Android app is developed where the user can select an image and the corresponding objects with the score are displayed
+below.A spark server is run at the back end.<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/Upload1.png" width="250" />
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/Select%20pic.png" width="250"  hspace=20/><br>
+The images are predicted in the below screenshot.<br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/Math.png" width="250" />
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab6-Fuzzy%20Logic%20And%20Android%20Image%20Classification/Documentation/Panda%201.png" width="250"  hspace=20/><br>
+
 
 
 
