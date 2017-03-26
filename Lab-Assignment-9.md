@@ -16,10 +16,8 @@ So what does change? ConvNet architectures make the explicit assumption that the
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/10.PNG" width=650/><br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/11.PNG" width=650/><br>
 <b><u>Graph</u></b><br><br>
-<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/9.PNG" width=650/><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/Tensorboard_Graph.JPG" width=650/><br>
 <b><u> Other Graph</u></b><br><br>
-<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/10.PNG" width=650/><br><br>
-<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/11.PNG" width=650/><br><br>
 
 
 
