@@ -17,7 +17,25 @@ So what does change? ConvNet architectures make the explicit assumption that the
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/11.PNG" width=650/><br>
 <b><u>Graph</u></b><br><br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/Tensorboard_Graph.JPG" width=650/><br>
-<b><u> Other Graph</u></b><br><br>
+<b><u> Other Tensor Board Graphs</u></b><br><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/2.1.png" width=650/><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/3.1.png" width=650/><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/4.1.png" width=650/><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/5.1.png" width=650/><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/6.1.png" width=650/><br>
+<b><u>Task 2</u></b><br>
+Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features<br><b>a.</b>Google Conversation API<br><b>b.</b>Question answering for images<br><b>c</b>.Connect it to Clarifai API or Spark AP.<br><hr>
+API.AI makes it possible for your service to receive and respond to user queries in natural language. So whether you aim to answer questions or help users to be more productive, API.AI can help you build engaging experiences.<br>
+<b><u>Data Retrival</u></b><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/data_redirecting_site.JPG" width=650/><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/results_on_redirecting_site.JPG" width=650/><br>
+<b><u>Google Conversation</u></b><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/batman_results.JPG" width=650/><br>
+<img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/ironman_results.JPG" width=650/><br>
+
+
+
+
 
 
 
