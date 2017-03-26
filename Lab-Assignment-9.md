@@ -29,6 +29,7 @@ API.AI makes it possible for your service to receive and respond to user queries
 <b><u>Data Retrival</u></b><br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/data_redirecting_site.JPG" width=650/><br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/results_on_redirecting_site.JPG" width=650/><br>
+<br>
 <b><u>Google Conversation</u></b><br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/batman_results.JPG" width=650/><br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab-9-Convolution%20Neural%20Network/Documentation/ironman_results.JPG" width=650/><br>
