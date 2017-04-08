@@ -32,7 +32,7 @@ All the visualizations for the the inception model are displayed below.<br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab10-Inception%20Model/Documentation/finatr.PNG" width=550/><br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab10-Inception%20Model/Documentation/activations.PNG" width=550/><br><br>
 <b><u>Task 2</u></b><br>
-Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features.<b>a</b> Web application for Visual Question answering<br> <b>b.</b>Connect the web application to TensorFlow AP.<br><br><hr>
+Develop a Web-based Application for Visual Question Answering that is relevant to your own project including the following features.<b>a</b> Web application for Visual Question answering<br> <b>b.</b>Connect the web application to TensorFlow AP.<br><hr>
 <b><u>Web Page</u></b><br><br>
 <img src="https://github.com/nikky4222/BigDataSpring2017/blob/master/Lab10-Inception%20Model/Documentation/task2.1.PNG" width=650/><br><br>
 <b><u>Prediction 1</u></b><br><br>
